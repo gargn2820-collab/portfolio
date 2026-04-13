@@ -1,0 +1,239 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #1e1e1e;
+    font-family: sans-serif;
+    color: #a0a0a0;
+    line-height: 1.6;
+}
+#container{
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: 350px 1fr;
+  
+    gap: 40px;
+    margin: auto;
+    padding-top: 40px;
+}
+#sidebar{
+    height: 90vh; 
+     background-color: #2a2a2a;
+    border-radius: 16px;
+    border: 1px solid #3a3a3a;
+    position: sticky;
+    top: 40px;
+
+}
+#maincontent{
+   
+    background-color: #2a2a2a;
+     grid-template-rows: auto;
+}
+#name img{
+    border-radius: 50%;
+    height: 90px; 
+}
+#name{
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3a3a3a;
+    margin: 20px;
+}
+#name h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: aliceblue;
+}
+#name p{
+    background-color: #1e1e1e;
+    border-radius: 15px;
+    border: 1px solid #3a3a3a;
+    display: inline-block;
+    padding: 5px 15px;
+    color: #ffbf00;
+}
+#contect{
+    margin: 30px;
+    border-bottom: 2px solid #3a3a3a; 
+}
+#contect #email{
+    margin-bottom: 10px;
+    line-height: 25px;
+}
+#contect #phone{
+    margin-bottom: 10px;
+    line-height: 25px;
+}
+#contect #location{
+    padding-bottom: 25px;
+    line-height: 20px;
+}
+#contect p{
+    color: aliceblue;
+}
+#contect h3{
+    font-weight: 500;
+    font-size:17px;
+    color: #a0a0a0;
+}
+#contect a{
+text-decoration: none;
+color: aliceblue;
+}
+#foot img{
+    height: 24px;
+      margin-left: 5px;
+      filter: grayscale(1) invert(0.7);
+}
+#foot{
+    text-align: center;
+    padding:  0px;
+    
+  
+}
+#foot img:hover{
+    filter: grayscale(0) invert(0);
+}
+#nav a{
+    text-decoration: none;
+    color: #a0a0a0;
+    padding: 20px;
+    font-weight: 500;
+    font-size: 17px;
+}
+#nav{
+   
+    display: flex;
+    justify-content: end;
+    border-bottom: 2px solid #3a3a3a; 
+    margin: 30px;
+    padding-bottom: 10px;
+
+}
+#nav a:hover{
+    color: #ffbf00;
+}
+#aboutme{
+    margin: 30px;
+     border-bottom: 2px solid #3a3a3a; 
+}
+#line{
+    width: 50px;
+    height: 5px;
+   background-color:#ffd325;
+   margin-bottom: 15px;
+}
+#aboutme h2{
+    color: aliceblue;
+    font-size: 1.5rem;
+    padding-bottom: 6px;
+}
+#aboutme p{
+    text-align: justify;
+    color: #a0a0a0;
+    margin-bottom: 10px;
+}
+#myskill{
+    margin: 30px;
+    border-bottom: 2px solid #3a3a3a; 
+}
+#myskill h2{
+    color: aliceblue;
+    font-weight: 1.5rem;
+    padding-bottom: 6px;
+}
+#myskill img{
+    width: 48px;
+    height: 48px;
+    filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);
+    margin-bottom: 15px;
+}
+#griditem{
+    display:grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit , minmax(120px,1fr));
+    margin-top: 10px;
+}
+.item{
+    
+    padding: 20px;
+     border: 2px solid #3a3a3a; 
+     border-radius: 10px;
+     background-color: #1e1e1e;
+     text-align: center;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+     margin-bottom: 20px;
+}
+.item h3{
+    font-size: 1rem;
+    font-weight: 500;
+}
+.item:hover{
+    transform: scale(1.1);
+    box-sizing: 0px 0px 10px 5px rgba(0,0,0,0.3);
+}
+#education {
+    margin: 30px;
+    border-bottom: 2px solid #3a3a3a; 
+}
+#ed{
+     color: aliceblue;
+    font-size: 1.5rem;
+    padding-bottom: 6px;
+}
+#bca{
+    color: aliceblue;
+    font-size: 1.3rem;
+}
+#edb{
+    padding: 20px;
+    position: relative;
+    margin-bottom: 20px;
+}
+#yr{
+   margin-bottom: 5px;
+    color: #a0a0a0;
+    font-size: 0.9rem;
+
+}
+#univer{
+    margin-bottom: 10px;
+}
+#diss{
+     color: #a0a0a0;
+}
+#coll{
+     color: #a0a0a0;
+     font-family: italic;
+}
+#cir{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    border: 3px solid #ffd325;
+    position: absolute;
+    top: 22px;
+    left: 0;
+    z-index: 1;
+
+}
+#li{
+    width: 2px;
+    position: absolute;
+    top: 22px;
+    bottom: 0;
+    left: 5px;
+    border: 2px solid #3a3a3a;
+}
+#portfolio h2{
+    color: aliceblue;
+      font-size: 1.5rem;
+    padding-bottom: 6px;
+}
+#portfolio{
+    margin: 30px;
+}
